@@ -1,0 +1,22 @@
+/* Experiment No. : 7(CSS) */
+header { display: block;
+    background-color: lightgray;
+    text-align: center; 
+    padding: 15px; 
+}
+header span { display: inline;
+     color: red;
+}
+.menu1 a { display: inline-block;
+    background-color: lightblue;
+    padding: 8px 12px; 
+    margin: 10px 4px 0 0;
+    text-decoration: none;
+}
+.menu2 a { float: left; 
+    background-color: lightgreen;
+    padding: 8px 12px; 
+    margin: 8px 8px 0 0; 
+    text-decoration: none; 
+}
+.clear { clear: both; }
