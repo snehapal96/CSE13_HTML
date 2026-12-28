@@ -1,0 +1,28 @@
+/* Experiment No. : 10(CSS) */
+body { margin: 0; }
+/* Mobile first: items stacked in a column */
+.navbar { display: flex; 
+  flex-direction: column; 
+  align-items: center;
+  background-color: #222; 
+  padding: 0.8rem 1rem; 
+}
+.navbar a { color: white; 
+  text-decoration: none; 
+  display: inline-block; 
+  padding: 0.4rem 0.6rem;
+}
+.logo { font-size: 1.4rem; 
+  font-weight: bold; 
+}
+.links, .actions { display: flex; 
+  flex-wrap: wrap; 
+  justify-content: center; 
+}
+.actions { font-weight: bold; }
+/* Larger screens: one row */
+@media (min-width: 769px) {
+  .navbar { flex-direction: row; 
+    justify-content: space-between; 
+  }
+}
